@@ -1,0 +1,2 @@
+# QuantpicksAI
+Sportsbetting AI website
